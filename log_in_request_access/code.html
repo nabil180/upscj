@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In &amp; Request Access — Keepsake</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ochre-tint': '#EEF2FF',
+        'warm-ochre': '#4338CA',
+        'light-primary': '#4F46E5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#EEF2FF',
+        'light-secondary': '#0F172A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2FF',
+        'light-on-secondary-container': '#3730A3',
+        'light-tertiary': '#2563EB',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBEAFE',
+        'light-on-tertiary-container': '#1E40AF',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0B1120',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#818CF8',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#312E81',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A8A',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#070B14',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4F46E5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+Bengali:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } html[lang="bn"] body, html[lang="bn"] .font-body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; }</style>
+  <style id="dark-mode-styles">
+    html.dark body, html.dark .bg-light-surface, html.dark .bg-light-background { background-color: #0B1120 !important; color: #F8FAFC !important; }
+    html.dark .bg-light-surface-container-lowest { background-color: #0F172A !important; }
+    html.dark .bg-light-surface-container-lowest\/85 { background-color: rgba(15, 23, 42, 0.88) !important; }
+    html.dark .bg-light-surface-container-low { background-color: #1E293B !important; }
+    html.dark .bg-light-surface-container { background-color: #263348 !important; }
+    html.dark .bg-light-secondary-container, html.dark .bg-light-secondary-container\/70, html.dark .bg-warm-ochre-tint { background-color: #1E293B !important; }
+    html.dark .text-light-on-surface, html.dark .text-light-on-background { color: #F8FAFC !important; }
+    html.dark .text-light-on-surface-variant { color: #CBD5E1 !important; }
+    html.dark .text-light-primary, html.dark .text-warm-ochre { color: #818CF8 !important; }
+    html.dark .border-light-outline-variant, html.dark .border-light-outline-variant\/60 { border-color: #334155 !important; }
+    html.dark input, html.dark textarea, html.dark select { background-color: #0F172A !important; color: #F8FAFC !important; border-color: #334155 !important; }
+    html.dark .bg-light-primary { background-color: #4F46E5 !important; color: #FFFFFF !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col items-center justify-center bg-light-surface-container-low px-gutter-md py-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col items-center text-center gap-gutter-sm">
+        <a href="../batch-home/BatchMemorialHome.html" class="inline-flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyDN7hkuKc5NrBhPAE81DWRAb3ZQiBV4pMLcG4Cl-7FRPVlFd5XF-0w4NXxHx7DHwEG4PikbeATH_K3Ll2VrzpqtyQfoy3X29MwjJT8jCuqL0MaOzc9Lmy-x7IH4pLvCUo-u2wiyfHl8dbiKaK5RLMsxu5aJmfb8d57Gb-54tRhLPAdiabSCh0y0Adx2CeZ9W_maCIvB-0Dv-gyOGrOYqJmTb94pmFqiFWBNdw4Q7BiQlJ6IcErQDhAACQ" alt="UPSCJ SSC Batch 2025 Logo" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant">
+        </a>
+        <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">UPSCJ SSC Batch 2025</h1>
+        <p data-i18n="login_subtitle" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Private archive for UPSCJ SSC Batch 2025 (Session 23–24) members and faculty.
+        </p>
+        <div class="mt-gutter-xs flex items-center justify-center gap-gutter-md">
+          <button id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Toggle dark mode" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span id="theme-thumb" class="absolute left-1 top-1 bottom-1 w-7 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="theme-icon-light" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            </span>
+            <span id="theme-icon-dark" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            </span>
+          </button>
+          <button id="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language between English and Bangla" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span id="lang-thumb" class="absolute left-1 top-1 bottom-1 w-9 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="lang-label-en" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-md">EN</span>
+            <span id="lang-label-bn" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-md">বাং</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-lg">
+        <!-- Auth Mode Tabs -->
+        <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+          <button role="tab" id="auth-tab-login" aria-selected="true" type="button" class="auth-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Log In</span>
+          </button>
+          <button role="tab" id="auth-tab-request" aria-selected="false" type="button" class="auth-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-lg hover:text-light-primary">
+            <span data-design-text-token="label-lg">Request Access</span>
+          </button>
+        </div>
+
+        <!-- Log In Panel -->
+        <form id="panel-login" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="login-email" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Batch Email</label>
+            <input id="login-email" type="email" placeholder="rohan.deshmukh@batch24.edu" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <label for="login-password" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Password</label>
+              <a href="#forgot" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">Forgot password?</a>
+            </div>
+            <div class="relative">
+              <input id="login-password" type="password" placeholder="Enter your password" class="w-full pr-10 rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+              <button id="toggle-pw" type="button" aria-label="Show password" class="absolute right-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant hover:text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="mt-gutter-xs w-full py-gutter-sm px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sign In to Archive</span>
+          </button>
+        </form>
+
+        <!-- Request Access Panel -->
+        <form id="panel-request" class="hidden flex flex-col gap-gutter-md">
+          <div class="p-gutter-sm rounded bg-warm-ochre-tint text-warm-ochre flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">verified_user</span>
+            <p class="font-body text-body-sm" data-design-text-token="body-sm">
+              Every sign-in request is manually verified by the batch admin before access is granted.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="req-name" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Full Name</label>
+            <input id="req-name" type="text" placeholder="e.g., Priya Nair" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="req-roll" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Roll No. / Role</label>
+              <input id="req-roll" type="text" placeholder="24-18 or Faculty" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="req-phone" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone</label>
+              <input id="req-phone" type="tel" placeholder="+91 98..." class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="req-email" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Email Address</label>
+            <input id="req-email" type="email" placeholder="priya.nair@email.com" class="rounded border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <button type="submit" class="mt-gutter-xs w-full py-gutter-sm px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Submit Verification Request</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="text-center">
+        <a href="../batch-home/BatchMemorialHome.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Batch Home</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: { login_subtitle: 'Private archive for UPSCJ SSC Batch 2025 (Session 23–24) members and faculty.' },
+        bn: { login_subtitle: 'ইউপিএসসিজে এসএসসি ব্যাচ ২০২৫ (সেশন ২৩–২৪)-এর যাচাইকৃত সদস্য ও শিক্ষকদের জন্য ব্যক্তিগত আর্কাইভ।' }
+      };
+      const PAGE_TEXT = [
+        ['#auth-tab-login span', 'Log In', 'লগ ইন'],
+        ['#auth-tab-request span', 'Request Access', 'অ্যাক্সেসের আবেদন'],
+        ['#panel-login button[type="submit"] span', 'Sign In to Archive', 'আর্কাইভে প্রবেশ করুন'],
+        ['#panel-request button[type="submit"] span', 'Submit Verification Request', 'যাচাইয়ের জন্য আবেদন করুন']
+      ];
+      function applyLanguage(lang) {
+        const isBn = lang === 'bn';
+        document.documentElement.lang = isBn ? 'bn' : 'en';
+        try { localStorage.setItem('unitedians_lang', lang); } catch (e) {}
+        const toggle = document.getElementById('lang-toggle'), thumb = document.getElementById('lang-thumb'), lblEn = document.getElementById('lang-label-en'), lblBn = document.getElementById('lang-label-bn');
+        if (toggle && thumb && lblEn && lblBn) {
+          toggle.setAttribute('aria-checked', isBn ? 'true' : 'false');
+          thumb.style.transform = isBn ? 'translateX(36px)' : 'translateX(0px)';
+          lblEn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-surface-variant' : 'text-light-on-primary');
+          lblBn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-primary' : 'text-light-on-surface-variant');
+        }
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (I18N[lang][k]) el.textContent = I18N[lang][k]; });
+        PAGE_TEXT.forEach(function (entry) { const el = document.querySelector(entry[0]); if (el) el.textContent = isBn ? entry[2] : entry[1]; });
+      }
+      let currentLang = 'en';
+      try { const s = localStorage.getItem('unitedians_lang'); if (s === 'bn' || s === 'en') currentLang = s; } catch (e) {}
+      applyLanguage(currentLang);
+      const t = document.getElementById('lang-toggle');
+      if (t) t.addEventListener('click', function () { currentLang = currentLang === 'en' ? 'bn' : 'en'; applyLanguage(currentLang); });
+
+      const tabLogin = document.getElementById('auth-tab-login');
+      const tabReq = document.getElementById('auth-tab-request');
+      const panelLogin = document.getElementById('panel-login');
+      const panelReq = document.getElementById('panel-request');
+      const pwInput = document.getElementById('login-password');
+      const togglePw = document.getElementById('toggle-pw');
+
+      function setMode(mode) {
+        const isLogin = mode === 'login';
+        tabLogin.setAttribute('aria-selected', isLogin ? 'true' : 'false');
+        tabReq.setAttribute('aria-selected', isLogin ? 'false' : 'true');
+        tabLogin.className = isLogin
+          ? 'auth-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg'
+          : 'auth-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-lg hover:text-light-primary';
+        tabReq.className = !isLogin
+          ? 'auth-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-lg'
+          : 'auth-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-lg hover:text-light-primary';
+        panelLogin.classList.toggle('hidden', !isLogin);
+        panelReq.classList.toggle('hidden', isLogin);
+      }
+
+      if (tabLogin && tabReq) {
+        tabLogin.addEventListener('click', function () { setMode('login'); });
+        tabReq.addEventListener('click', function () { setMode('request'); });
+      }
+      if (togglePw && pwInput) {
+        togglePw.addEventListener('click', function () {
+          pwInput.type = pwInput.type === 'password' ? 'text' : 'password';
+        });
+      }
+    })();
+  </script>
+  <script id="theme-toggle-script">
+    (function () {
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        document.documentElement.classList.toggle("dark", isDark);
+        try { localStorage.setItem("unitedians_theme", isDark ? "dark" : "light"); } catch (e) {}
+        const toggle = document.getElementById("theme-toggle");
+        const thumb = document.getElementById("theme-thumb");
+        const iconLight = document.getElementById("theme-icon-light");
+        const iconDark = document.getElementById("theme-icon-dark");
+        if (toggle && thumb && iconLight && iconDark) {
+          toggle.setAttribute("aria-checked", isDark ? "true" : "false");
+          thumb.style.transform = isDark ? "translateX(28px)" : "translateX(0px)";
+          iconLight.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-surface-variant" : "text-light-on-primary");
+          iconDark.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-primary" : "text-light-on-surface-variant");
+        }
+      }
+      let currentTheme = "light";
+      try { const saved = localStorage.getItem("unitedians_theme"); if (saved === "dark" || saved === "light") currentTheme = saved; } catch (e) {}
+      applyTheme(currentTheme);
+      const btn = document.getElementById("theme-toggle");
+      if (btn) btn.addEventListener("click", function () {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        applyTheme(currentTheme);
+      });
+    })();
+  </script>
+
+
+</body></html>

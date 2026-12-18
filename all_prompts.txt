@@ -1,0 +1,57 @@
+UPSCJ SSC Batch 2025 — User Prompts History
+===========================================
+Note: Earlier prompts from the very start of the project before conversation compaction are no longer in session memory. Below are all prompts from the available history in chronological order:
+
+1. merge the 3 batch directory option in a one page with swtich button
+
+2. in the header in every page, put teacher button beside the batch button
+
+3. what more can i modify?
+
+4. admin portal will be automatically appear in admin profile page
+
+5. @Log In & Request Access to set the admin or member role on login so you can test both views, let me know.
+
+6. i will make only one admin member. should need admin login?
+
+7. undo last change
+
+8. Continue improving my existing Batch Memories — Class of 2026 design.
+IMPORTANT: The current design has already been approved by its intended audience. Do not redesign it or change its visual identity.
+Preserve:
+- Minimalist editorial aesthetic
+- Warm light background
+- Indigo/purple accent colors
+- Existing typography
+- Current navigation structure
+- Existing page layouts
+- Card styles, spacing and visual hierarchy
+Introduce the following improvements:
+- Create a beautiful fullscreen memory lightbox with image navigation.
+- Design individual student yearbook profile pages.
+- Improve the college journey timeline with a more immersive presentation.
+- Add elegant loading, empty and error states.
+- Improve mobile navigation and responsive layouts.
+- Add subtle interactions and micro-animations.
+- Maintain consistent branding: Batch Memories — Class of 2026.
+Do not remove existing functionality or invent unrelated features.
+The objective is to refine an already-approved design, not replace it.
+
+9. add a dark mode slidebar in header of every page
+
+10. in this page put the dark mode slidebar beside eng to ban slidebarrrrrr
+
+11. put the dark mode slide bar and language slide bar under  "Private archive for verified batch members and faculty." text. and put some gap between them
+
+12. can i give you google drive folder link and then i can use photos and videos in this project
+
+13. put this pic in home pagw
+
+14. undo previous task
+
+15. i am giving you some info about our batch, you will use them and correct the web pages where needed.
+we are student of UPSCJ. we are ssc batch 2025. our seesion was 23-24.
+
+16. we were 65 students and there were 25 teachers .
+
+17. can you give me my all prompt in txt file

@@ -1,0 +1,746 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memories Gallery — UPSCJ SSC Batch 2025</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ochre-tint': '#EEF2FF',
+        'warm-ochre': '#4338CA',
+        'light-primary': '#4F46E5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#EEF2FF',
+        'light-secondary': '#0F172A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2FF',
+        'light-on-secondary-container': '#3730A3',
+        'light-tertiary': '#2563EB',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBEAFE',
+        'light-on-tertiary-container': '#1E40AF',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0B1120',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#818CF8',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#312E81',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A8A',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#070B14',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4F46E5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+Bengali:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[lang="bn"] body, html[lang="bn"] .font-body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes lightboxZoom { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: scale(1); } }
+    .animate-fade-up { animation: fadeSlideUp 0.35s cubic-bezier(0.2, 0, 0, 1) both; }
+    .animate-lightbox { animation: lightboxZoom 0.24s cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .animate-fade-up, .animate-lightbox { animation: none; } }
+  </style>
+  <style id="dark-mode-styles">
+    html.dark body, html.dark .bg-light-surface, html.dark .bg-light-background { background-color: #0B1120 !important; color: #F8FAFC !important; }
+    html.dark .bg-light-surface-container-lowest { background-color: #0F172A !important; }
+    html.dark .bg-light-surface-container-lowest\/85 { background-color: rgba(15, 23, 42, 0.88) !important; }
+    html.dark .bg-light-surface-container-low { background-color: #1E293B !important; }
+    html.dark .bg-light-surface-container { background-color: #263348 !important; }
+    html.dark .bg-light-secondary-container, html.dark .bg-light-secondary-container\/70, html.dark .bg-warm-ochre-tint { background-color: #1E293B !important; }
+    html.dark .text-light-on-surface, html.dark .text-light-on-background { color: #F8FAFC !important; }
+    html.dark .text-light-on-surface-variant { color: #CBD5E1 !important; }
+    html.dark .text-light-primary, html.dark .text-warm-ochre { color: #818CF8 !important; }
+    html.dark .border-light-outline-variant, html.dark .border-light-outline-variant\/60 { border-color: #334155 !important; }
+    html.dark input, html.dark textarea, html.dark select { background-color: #0F172A !important; color: #F8FAFC !important; border-color: #334155 !important; }
+    html.dark .bg-light-primary { background-color: #4F46E5 !important; color: #FFFFFF !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/85 backdrop-blur-md border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../batch-home/BatchMemorialHome.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyDN7hkuKc5NrBhPAE81DWRAb3ZQiBV4pMLcG4Cl-7FRPVlFd5XF-0w4NXxHx7DHwEG4PikbeATH_K3Ll2VrzpqtyQfoy3X29MwjJT8jCuqL0MaOzc9Lmy-x7IH4pLvCUo-u2wiyfHl8dbiKaK5RLMsxu5aJmfb8d57Gb-54tRhLPAdiabSCh0y0Adx2CeZ9W_maCIvB-0Dv-gyOGrOYqJmTb94pmFqiFWBNdw4Q7BiQlJ6IcErQDhAACQ" alt="UPSCJ SSC Batch 2025 Logo" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shadow-sm shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap" data-design-text-token="title-md">Batch Memories</span>
+            <span class="font-mono text-mono-sm text-light-primary whitespace-nowrap" data-design-text-token="mono-sm">UPSCJ · SSC BATCH 2025</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="../batch-home/BatchMemorialHome.html" data-i18n="nav_home" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">About Us</a>
+          <a href="../batch-directory/BatchDirectory.html" data-i18n="nav_batch" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Batch</a>
+          <a href="../teachers-directory/TeachersDirectory.html" data-i18n="nav_teachers" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Teachers</a>
+          <a href="../memories-wall/MemoriesWall.html" data-i18n="nav_memories" class="font-label text-label-lg text-light-primary whitespace-nowrap transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Memories</a>
+          <a href="../batch-timeline/BatchTimeline.html" data-i18n="nav_timeline" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Timeline</a>
+          <a href="../discussions/Discussions.html" data-i18n="nav_discussions" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Discussions</a>
+          <a href="../documentation/Documentation.html" data-i18n="nav_docs" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Docs</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Toggle dark mode" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span id="theme-thumb" class="absolute left-1 top-1 bottom-1 w-7 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="theme-icon-light" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            </span>
+            <span id="theme-icon-dark" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            </span>
+          </button>
+          <button id="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language between English and Bangla" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="lang-thumb" class="absolute left-1 top-1 bottom-1 w-9 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="lang-label-en" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-md">EN</span>
+            <span id="lang-label-bn" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-md">বাং</span>
+          </button>
+          <div class="relative hidden sm:inline-flex" id="notifications-wrapper">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-haspopup="true" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+              <span id="notifications-dot" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-menu" class="hidden absolute right-0 top-12 w-80 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-md z-50">
+              <div class="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-title text-title-sm text-light-on-surface">Notifications</span>
+                <button id="mark-all-read" type="button" class="font-label text-label-sm text-light-primary hover:underline">Mark all read</button>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="../memories-wall/MemoriesWall.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Ananya Rao shared a new memory: <strong class="font-medium">Final Jury Prep</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">2h ago</span>
+                </a>
+                <a href="../discussions/Discussions.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Meera Krishnan replied to <strong class="font-medium">Reunion 2031 planning</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">5h ago</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="../user-profile/UserProfile.html" aria-label="My Space" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Drawer -->
+      <div id="mobile-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile drawer navigation" class="grid grid-cols-2 gap-gutter-sm">
+          <a href="../batch-home/BatchMemorialHome.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Home</a>
+          <a href="../about-us/AboutUs.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">About Us</a>
+          <a href="../batch-directory/BatchDirectory.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Batch</a>
+          <a href="../teachers-directory/TeachersDirectory.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Teachers</a>
+          <a href="../memories-wall/MemoriesWall.html" class="px-gutter-md py-gutter-sm rounded bg-light-secondary-container font-label text-label-lg text-light-primary">Memories</a>
+          <a href="../batch-timeline/BatchTimeline.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Timeline</a>
+          <a href="../discussions/Discussions.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Discussions</a>
+          <a href="../user-profile/UserProfile.html" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">My Space</a>
+        </nav>
+      </div>
+
+      <!-- Mobile Quick Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant/60 px-gutter-md py-gutter-xs flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../batch-home/BatchMemorialHome.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Home</a>
+        <a href="../memories-wall/MemoriesWall.html" class="font-label text-label-md text-light-primary whitespace-nowrap py-gutter-xs">Memories</a>
+        <a href="../batch-timeline/BatchTimeline.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Timeline</a>
+        <a href="../batch-directory/BatchDirectory.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Batch</a>
+        <a href="../teachers-directory/TeachersDirectory.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Teachers</a>
+        <a href="../discussions/Discussions.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Discussions</a>
+        <a href="../user-profile/UserProfile.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">My Space</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Immersive Gallery Header & Filters -->
+      <section class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">IMMERSIVE ARCHIVE · UPSCJ SSC BATCH 2025</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface" data-design-text-token="display-lg">Memories &amp; Quote Cards</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              A curated masonry gallery of campus photography, Google Drive albums, and auto-generated keepsake quote cards.
+            </p>
+          </div>
+          <a href="../share-moment/ShareMoment.html" class="self-start md:self-auto inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_photo_alternate</span>
+            <span data-design-text-token="label-lg">Upload Photo or Quote</span>
+          </a>
+        </div>
+
+        <!-- Category Filter & Search Bar -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant self-start inline-flex" role="tablist" aria-label="Filter gallery">
+            <button type="button" data-filter="all" class="gallery-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">All Gallery</button>
+            <button type="button" data-filter="trips" class="gallery-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-md hover:text-light-primary transition-colors duration-state-change">Field Trips</button>
+            <button type="button" data-filter="studio" class="gallery-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-md hover:text-light-primary transition-colors duration-state-change">Studio &amp; Lab</button>
+            <button type="button" data-filter="farewell" class="gallery-tab px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-md hover:text-light-primary transition-colors duration-state-change">Farewell</button>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div class="relative flex-1 sm:w-60">
+              <label for="gallery-search" class="sr-only">Search memories</label>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="gallery-search" type="search" placeholder="Search memories..." class="w-full pl-9 pr-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <button id="gallery-refresh-btn" type="button" title="Refresh archive" aria-label="Refresh archive" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">refresh</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Error State Banner (hidden by default) -->
+        <div id="gallery-error" role="alert" class="hidden mb-gutter-lg p-gutter-md rounded-md bg-light-error-container border border-light-error/30 text-light-on-error-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">cloud_off</span>
+            <p class="font-body text-body-md" data-design-text-token="body-md">Could not sync latest Drive album updates. Showing cached batch memories.</p>
+          </div>
+          <button id="gallery-retry-btn" type="button" class="self-start sm:self-auto px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-md hover:opacity-90 transition-opacity">Retry Sync</button>
+        </div>
+
+        <!-- Loading Skeleton State (hidden by default) -->
+        <div id="gallery-loading" class="hidden grid grid-cols-1 md:grid-cols-12 gap-gutter-lg mb-section" aria-busy="true" aria-label="Loading memories">
+          <div class="md:col-span-8 min-h-[320px] md:min-h-[420px] rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col justify-end gap-gutter-sm animate-pulse">
+            <div class="h-5 w-36 rounded-full bg-light-surface-container"></div>
+            <div class="h-7 w-3/4 rounded bg-light-surface-container"></div>
+            <div class="h-4 w-1/2 rounded bg-light-surface-container"></div>
+          </div>
+          <div class="md:col-span-4 min-h-[320px] md:min-h-[420px] rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-end gap-gutter-sm animate-pulse">
+            <div class="h-5 w-24 rounded-full bg-light-surface-container"></div>
+            <div class="h-6 w-2/3 rounded bg-light-surface-container"></div>
+            <div class="h-4 w-full rounded bg-light-surface-container"></div>
+          </div>
+        </div>
+
+        <!-- Empty State (hidden by default) -->
+        <div id="gallery-empty" class="hidden mb-section p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center text-center gap-gutter-md">
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-secondary-container text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">photo_library</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs max-w-md">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">No matching memories found</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Try another search term or switch back to All Gallery to browse every UPSCJ SSC Batch 2025 moment.</p>
+          </div>
+          <button id="gallery-reset-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">Reset Filters</button>
+        </div>
+
+        <!-- Asymmetric Masonry-Inspired Photo Gallery -->
+        <div id="memory-courtyard" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg mb-section scroll-mt-24">
+          <!-- Featured Wide Hero Photo (8 cols) -->
+          <article data-category="farewell" data-lb-index="0" data-search="graduation week old courtyard steps may 2026 farewell" tabindex="0" role="button" aria-label="Open Graduation Week at the Old Courtyard Steps in fullscreen lightbox" class="gallery-item cursor-pointer md:col-span-8 group relative overflow-hidden rounded-lg border border-light-outline-variant bg-light-inverse-surface shadow-md min-h-[320px] md:min-h-[420px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="UPSCJ SSC Batch 2025 gathered on the main courtyard steps" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-light-inverse-surface via-light-inverse-surface/35 to-transparent"></div>
+            <span class="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface shadow-sm opacity-90 group-hover:opacity-100 transition-opacity" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-md">open_in_full</span>
+            </span>
+            <div class="relative h-full flex flex-col justify-end p-gutter-lg md:p-gutter-xl gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary/90 text-light-on-primary font-mono text-mono-sm" data-design-text-token="mono-sm">MAY 2026 · COURTYARD</span>
+              <h2 class="font-headline text-headline-md text-light-inverse-on-surface" data-design-text-token="headline-md">Graduation Week at the Old Courtyard Steps</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">All 65 batchmates together on the UPSCJ Academic Block steps.</p>
+            </div>
+          </article>
+
+          <!-- Tall Side Card (4 cols) -->
+          <article id="memory-munnar" data-category="trips" data-lb-index="1" data-search="sunrise ridge above munnar nov 2024 field trip tea bus" tabindex="0" role="button" aria-label="Open Sunrise Ridge Above Munnar in fullscreen lightbox" class="gallery-item cursor-pointer md:col-span-4 group relative overflow-hidden rounded-lg border border-light-outline-variant bg-light-inverse-surface shadow-md min-h-[320px] md:min-h-[420px] scroll-mt-24 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Sunrise Ridge Above Munnar" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-light-inverse-surface via-light-inverse-surface/35 to-transparent"></div>
+            <span class="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface shadow-sm opacity-90 group-hover:opacity-100 transition-opacity" aria-hidden="true">
+              <span class="material-symbols-outlined text-title-md">open_in_full</span>
+            </span>
+            <div class="relative h-full flex flex-col justify-end p-gutter-lg gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary/90 text-light-on-tertiary font-mono text-mono-sm" data-design-text-token="mono-sm">NOV 12, 2024</span>
+              <h2 class="font-headline text-headline-sm text-light-inverse-on-surface" data-design-text-token="headline-sm">Sunrise Ridge Above Munnar</h2>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Thermoses of cardamom tea and singing all the way down to the bus.</p>
+            </div>
+          </article>
+
+          <!-- Second Row Asymmetric (5 cols + 7 cols) -->
+          <article id="memory-jury" data-category="studio" data-lb-index="2" data-search="final jury prep room 204 feb 2026 studio lab sticky notes" tabindex="0" role="button" aria-label="Open Final Jury Prep in Room 204 in fullscreen lightbox" class="gallery-item cursor-pointer md:col-span-5 group overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm transition-all duration-surface-enter hover:-translate-y-1 hover:shadow-lg flex flex-col scroll-mt-24 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="relative aspect-[16/10] w-full overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Final Jury Prep" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <span class="absolute top-3 right-3 inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface shadow-sm opacity-90 group-hover:opacity-100 transition-opacity" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">open_in_full</span>
+              </span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">FEB 08, 2026 · ROOM 204</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Final Jury Prep in Room 204</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Late-evening project reviews with sticky notes of encouragement on every desk.</p>
+            </div>
+          </article>
+
+          <article id="memory-farewell" data-category="farewell" data-lb-index="3" data-search="last bell string lights farewell night may 2026 courtyard" tabindex="0" role="button" aria-label="Open Last Bell &amp; String Lights in fullscreen lightbox" class="gallery-item cursor-pointer md:col-span-7 group overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm transition-all duration-surface-enter hover:-translate-y-1 hover:shadow-lg flex flex-col scroll-mt-24 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="relative aspect-[16/9] w-full overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Last Bell and String Lights" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <span class="absolute top-3 right-3 inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface shadow-sm opacity-90 group-hover:opacity-100 transition-opacity" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">open_in_full</span>
+              </span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">MAY 18, 2026 · FAREWELL NIGHT</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Last Bell &amp; String Lights</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Signing keepsake notebooks under the courtyard fairy lights until midnight.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Auto-generated Quotation Cards Showcase -->
+        <div class="flex flex-col gap-gutter-xs mb-gutter-lg">
+          <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">AUTO-GENERATED KEEPSAKES</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Batchmate Quote Cards</h2>
+        </div>
+
+        <div id="memory-quotes" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch scroll-mt-24">
+          <article class="h-full p-gutter-xl rounded-lg bg-light-inverse-surface text-light-inverse-on-surface shadow-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-lg text-light-inverse-primary" aria-hidden="true">format_quote</span>
+              <blockquote class="font-headline text-headline-md text-light-inverse-on-surface text-pretty" data-design-text-token="headline-md">
+                &#34;We walked in thinking we were just studying for a degree, and walked out with forty-two siblings for life.&#34;
+              </blockquote>
+            </div>
+            <footer class="flex items-center gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Rohan Deshmukh" class="w-12 h-12 rounded-full object-cover border border-dark-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Rohan Deshmukh</span>
+                <span class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">UPSCJ · SSC BATCH 2025</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="h-full p-gutter-xl rounded-lg bg-light-secondary-container text-light-on-surface border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">format_quote</span>
+              <blockquote class="font-headline text-headline-md text-light-on-surface text-pretty" data-design-text-token="headline-md">
+                &#34;The best lectures happened after the bell rang, sitting on the courtyard steps with cutting chai.&#34;
+              </blockquote>
+            </div>
+            <footer class="flex items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Meera Krishnan" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Meera Krishnan</span>
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">UPSCJ · SSC BATCH 2025</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dark Navy Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Batch Memories — UPSCJ SSC Batch 2025</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Private memorial archive for batch members and faculty.</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">SESSION 2023–24 · UPSCJ</span>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Memory Lightbox -->
+    <div id="memory-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/95 backdrop-blur-md flex flex-col justify-between p-gutter-md md:p-gutter-xl">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="lb-counter" class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1 / 4</span>
+          <span id="lb-date" class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">MAY 2026 · COURTYARD</span>
+        </div>
+        <button id="lb-close" type="button" aria-label="Close lightbox" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-inverse-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Main Stage -->
+      <div class="flex-1 flex items-center justify-center gap-gutter-md md:gap-gutter-xl my-gutter-md min-h-0">
+        <button id="lb-prev" type="button" aria-label="Previous memory" class="shrink-0 inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-inverse-primary">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chevron_left</span>
+        </button>
+
+        <div class="animate-lightbox flex flex-col items-center max-w-4xl w-full gap-gutter-md min-w-0">
+          <div class="w-full max-h-[634px] overflow-hidden rounded-lg border border-dark-outline-variant bg-dark-surface-container-lowest shadow-2xl flex items-center justify-center" data-stitch-vh="max-h-[634px]===max-h-[62vh]">
+            <img id="lb-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Expanded memory" class="w-full max-h-[634px] object-contain" data-stitch-vh="max-h-[634px]===max-h-[62vh]">
+          </div>
+          <div class="flex flex-col items-center text-center gap-gutter-xs max-w-2xl">
+            <h2 id="lb-title" class="font-headline text-headline-md text-light-inverse-on-surface" data-design-text-token="headline-md">Graduation Week at the Old Courtyard Steps</h2>
+            <p id="lb-caption" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">All 65 batchmates together on the UPSCJ Academic Block steps.</p>
+            <span id="lb-credit" class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">Captured by Rohan Deshmukh</span>
+          </div>
+        </div>
+
+        <button id="lb-next" type="button" aria-label="Next memory" class="shrink-0 inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-inverse-primary">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+
+      <!-- Thumbnail Strip -->
+      <div id="lb-thumbs" class="flex items-center justify-center gap-gutter-sm overflow-x-auto pb-gutter-xs" aria-label="Memory thumbnails">
+        <button type="button" data-lb-jump="0" class="lb-thumb w-16 h-11 rounded overflow-hidden border-2 border-light-inverse-primary opacity-100 transition-opacity shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Courtyard Steps" class="w-full h-full object-cover">
+        </button>
+        <button type="button" data-lb-jump="1" class="lb-thumb w-16 h-11 rounded overflow-hidden border-2 border-transparent opacity-60 hover:opacity-100 transition-opacity shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Sunrise Ridge" class="w-full h-full object-cover">
+        </button>
+        <button type="button" data-lb-jump="2" class="lb-thumb w-16 h-11 rounded overflow-hidden border-2 border-transparent opacity-60 hover:opacity-100 transition-opacity shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Final Jury Prep" class="w-full h-full object-cover">
+        </button>
+        <button type="button" data-lb-jump="3" class="lb-thumb w-16 h-11 rounded overflow-hidden border-2 border-transparent opacity-60 hover:opacity-100 transition-opacity shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Last Bell" class="w-full h-full object-cover">
+        </button>
+      </div>
+    </div>
+
+  </div>
+  <script data-stitch-original-script="fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png">
+    (function () {
+      const I18N = {
+        en: { nav_home: 'Home', nav_about: 'About Us', nav_batch: 'Batch', nav_memories: 'Memories', nav_timeline: 'Timeline', nav_discussions: 'Discussions', nav_teachers: 'Teachers', nav_docs: 'Docs', nav_admin: 'Admin', nav_add_memory: 'Add Memory' },
+        bn: { nav_home: 'হোম', nav_about: 'আমাদের কথা', nav_batch: 'ব্যাচ', nav_memories: 'স্মৃতি', nav_timeline: 'টাইমলাইন', nav_discussions: 'আলোচনা', nav_teachers: 'শিক্ষকবৃন্দ', nav_docs: 'নির্দেশিকা', nav_admin: 'অ্যাডমিন', nav_add_memory: 'স্মৃতি যোগ করুন' }
+      };
+      const PAGE_TEXT = [
+        ['h1[data-design-text-token="display-lg"]', 'Memories & Quote Cards', 'স্মৃতি ও কোটেশন কার্ড'],
+        ['main p[data-design-text-token="body-md"]', 'A curated masonry gallery of campus photography, Google Drive albums, and auto-generated keepsake quote cards.', 'ক্যাম্পাসের ছবি, গুগল ড্রাইভ অ্যালবাম এবং স্বয়ংক্রিয়ভাবে তৈরি কোটেশন কার্ডের গ্যালারি।']
+      ];
+      function applyLanguage(lang) {
+        const isBn = lang === 'bn';
+        document.documentElement.lang = isBn ? 'bn' : 'en';
+        try { localStorage.setItem('unitedians_lang', lang); } catch (e) {}
+        const toggle = document.getElementById('lang-toggle'), thumb = document.getElementById('lang-thumb'), lblEn = document.getElementById('lang-label-en'), lblBn = document.getElementById('lang-label-bn');
+        if (toggle && thumb && lblEn && lblBn) {
+          toggle.setAttribute('aria-checked', isBn ? 'true' : 'false');
+          thumb.style.transform = isBn ? 'translateX(36px)' : 'translateX(0px)';
+          lblEn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-surface-variant' : 'text-light-on-primary');
+          lblBn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-primary' : 'text-light-on-surface-variant');
+        }
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (I18N[lang][k]) el.textContent = I18N[lang][k]; });
+        PAGE_TEXT.forEach(function (entry) { const el = document.querySelector(entry[0]); if (el) el.textContent = isBn ? entry[2] : entry[1]; });
+      }
+      let currentLang = 'en';
+      try { const s = localStorage.getItem('unitedians_lang'); if (s === 'bn' || s === 'en') currentLang = s; } catch (e) {}
+      applyLanguage(currentLang);
+      const t = document.getElementById('lang-toggle');
+      if (t) t.addEventListener('click', function () { currentLang = currentLang === 'en' ? 'bn' : 'en'; applyLanguage(currentLang); });
+
+      const tabs = document.querySelectorAll('.gallery-tab');
+      const items = document.querySelectorAll('.gallery-item');
+      const searchInput = document.getElementById('gallery-search');
+      const galleryGrid = document.getElementById('memory-courtyard');
+      const emptyState = document.getElementById('gallery-empty');
+      const loadingState = document.getElementById('gallery-loading');
+      const errorBanner = document.getElementById('gallery-error');
+      const resetBtn = document.getElementById('gallery-reset-btn');
+      const refreshBtn = document.getElementById('gallery-refresh-btn');
+      const retryBtn = document.getElementById('gallery-retry-btn');
+      let activeFilter = 'all';
+
+      function updateGalleryFilter() {
+        const q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        let visibleCount = 0;
+        items.forEach(function (item) {
+          const catMatch = activeFilter === 'all' || item.getAttribute('data-category') === activeFilter;
+          const hay = (item.getAttribute('data-search') || '').toLowerCase();
+          const searchMatch = !q || hay.includes(q);
+          const show = catMatch && searchMatch;
+          item.classList.toggle('hidden', !show);
+          if (show) visibleCount++;
+        });
+        if (galleryGrid) galleryGrid.classList.toggle('hidden', visibleCount === 0);
+        if (emptyState) emptyState.classList.toggle('hidden', visibleCount > 0);
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeFilter = tab.getAttribute('data-filter');
+          tabs.forEach(function (b) {
+            const active = b === tab;
+            b.className = 'gallery-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md transition-colors duration-state-change ' + (active ? 'bg-light-primary text-light-on-primary' : 'text-light-on-surface-variant hover:text-light-primary');
+          });
+          updateGalleryFilter();
+        });
+      });
+
+      if (searchInput) searchInput.addEventListener('input', updateGalleryFilter);
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          activeFilter = 'all';
+          if (searchInput) searchInput.value = '';
+          tabs.forEach(function (b) {
+            const active = b.getAttribute('data-filter') === 'all';
+            b.className = 'gallery-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md transition-colors duration-state-change ' + (active ? 'bg-light-primary text-light-on-primary' : 'text-light-on-surface-variant hover:text-light-primary');
+          });
+          updateGalleryFilter();
+        });
+      }
+
+      function triggerRefresh() {
+        if (!loadingState || !galleryGrid) return;
+        galleryGrid.classList.add('hidden');
+        if (emptyState) emptyState.classList.add('hidden');
+        if (errorBanner) errorBanner.classList.add('hidden');
+        loadingState.classList.remove('hidden');
+        setTimeout(function () {
+          loadingState.classList.add('hidden');
+          updateGalleryFilter();
+        }, 380);
+      }
+      if (refreshBtn) refreshBtn.addEventListener('click', triggerRefresh);
+      if (retryBtn) retryBtn.addEventListener('click', triggerRefresh);
+
+      // Fullscreen Lightbox
+      const LIGHTBOX_DATA = [
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10', date: 'MAY 2026 · COURTYARD', title: 'Graduation Week at the Old Courtyard Steps', caption: 'All 65 batchmates together on the UPSCJ Academic Block steps.', credit: 'Captured by Rohan Deshmukh' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10', date: 'NOV 12, 2024 · MUNNAR', title: 'Sunrise Ridge Above Munnar', caption: 'Thermoses of cardamom tea and singing all the way down to the bus.', credit: 'Captured by Kabir Sharma' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10', date: 'FEB 08, 2026 · ROOM 204', title: 'Final Jury Prep in Room 204', caption: 'Late-evening project reviews with sticky notes of encouragement on every desk.', credit: 'Captured by Ananya Rao' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10', date: 'MAY 18, 2026 · FAREWELL NIGHT', title: 'Last Bell & String Lights', caption: 'Signing keepsake notebooks under the courtyard fairy lights until midnight.', credit: 'Captured by Sana Ali' }
+      ];
+      const lb = document.getElementById('memory-lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbCounter = document.getElementById('lb-counter');
+      const lbDate = document.getElementById('lb-date');
+      const lbTitle = document.getElementById('lb-title');
+      const lbCaption = document.getElementById('lb-caption');
+      const lbCredit = document.getElementById('lb-credit');
+      const lbClose = document.getElementById('lb-close');
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+      const lbThumbs = document.querySelectorAll('.lb-thumb');
+      let lbIndex = 0;
+
+      function renderLightbox(idx) {
+        lbIndex = (idx + LIGHTBOX_DATA.length) % LIGHTBOX_DATA.length;
+        const item = LIGHTBOX_DATA[lbIndex];
+        if (lbImg) { lbImg.src = item.img; lbImg.alt = item.title; }
+        if (lbCounter) lbCounter.textContent = (lbIndex + 1) + ' / ' + LIGHTBOX_DATA.length;
+        if (lbDate) lbDate.textContent = item.date;
+        if (lbTitle) lbTitle.textContent = item.title;
+        if (lbCaption) lbCaption.textContent = item.caption;
+        if (lbCredit) lbCredit.textContent = item.credit;
+        lbThumbs.forEach(function (th, i) {
+          const active = i === lbIndex;
+          th.className = 'lb-thumb w-16 h-11 rounded overflow-hidden border-2 transition-opacity shrink-0 ' + (active ? 'border-light-inverse-primary opacity-100' : 'border-transparent opacity-60 hover:opacity-100');
+        });
+      }
+
+      function openLightbox(idx) {
+        if (!lb) return;
+        renderLightbox(idx);
+        lb.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        if (!lb) return;
+        lb.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      items.forEach(function (card) {
+        const idx = parseInt(card.getAttribute('data-lb-index') || '0', 10);
+        card.addEventListener('click', function () { openLightbox(idx); });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(idx); }
+        });
+      });
+
+      if (lbClose) lbClose.addEventListener('click', closeLightbox);
+      if (lbPrev) lbPrev.addEventListener('click', function () { renderLightbox(lbIndex - 1); });
+      if (lbNext) lbNext.addEventListener('click', function () { renderLightbox(lbIndex + 1); });
+      lbThumbs.forEach(function (th) {
+        th.addEventListener('click', function () {
+          renderLightbox(parseInt(th.getAttribute('data-lb-jump') || '0', 10));
+        });
+      });
+      if (lb) {
+        lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (!lb || lb.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') renderLightbox(lbIndex - 1);
+        if (e.key === 'ArrowRight') renderLightbox(lbIndex + 1);
+      });
+
+      // Mobile Drawer
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const drawer = document.getElementById('mobile-drawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          const open = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden', !open);
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (menuIcon) menuIcon.textContent = open ? 'close' : 'menu';
+        });
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      const btn = document.getElementById('notifications-btn');
+      const menu = document.getElementById('notifications-menu');
+      const dot = document.getElementById('notifications-dot');
+      const markRead = document.getElementById('mark-all-read');
+      if (btn && menu) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', isOpen);
+          btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        });
+        document.addEventListener('click', function (e) {
+          if (!menu.classList.contains('hidden') && !menu.contains(e.target) && e.target !== btn) {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      if (markRead && dot) {
+        markRead.addEventListener('click', function () {
+          dot.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+  <script id="theme-toggle-script">
+    (function () {
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        document.documentElement.classList.toggle("dark", isDark);
+        try { localStorage.setItem("unitedians_theme", isDark ? "dark" : "light"); } catch (e) {}
+        const toggle = document.getElementById("theme-toggle");
+        const thumb = document.getElementById("theme-thumb");
+        const iconLight = document.getElementById("theme-icon-light");
+        const iconDark = document.getElementById("theme-icon-dark");
+        if (toggle && thumb && iconLight && iconDark) {
+          toggle.setAttribute("aria-checked", isDark ? "true" : "false");
+          thumb.style.transform = isDark ? "translateX(28px)" : "translateX(0px)";
+          iconLight.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-surface-variant" : "text-light-on-primary");
+          iconDark.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-primary" : "text-light-on-surface-variant");
+        }
+      }
+      let currentTheme = "light";
+      try { const saved = localStorage.getItem("unitedians_theme"); if (saved === "dark" || saved === "light") currentTheme = saved; } catch (e) {}
+      applyTheme(currentTheme);
+      const btn = document.getElementById("theme-toggle");
+      if (btn) btn.addEventListener("click", function () {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        applyTheme(currentTheme);
+      });
+    })();
+  </script>
+
+
+</body></html>

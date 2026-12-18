@@ -1,0 +1,847 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discussions — UPSCJ SSC Batch 2025 Batch Forum</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ochre-tint': '#EEF2FF',
+        'warm-ochre': '#4338CA',
+        'light-primary': '#4F46E5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#EEF2FF',
+        'light-secondary': '#0F172A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2FF',
+        'light-on-secondary-container': '#3730A3',
+        'light-tertiary': '#2563EB',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBEAFE',
+        'light-on-tertiary-container': '#1E40AF',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0B1120',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#818CF8',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#312E81',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A8A',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#070B14',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4F46E5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+Bengali:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } html[lang="bn"] body, html[lang="bn"] .font-body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; }</style>
+  <style id="dark-mode-styles">
+    html.dark body, html.dark .bg-light-surface, html.dark .bg-light-background { background-color: #0B1120 !important; color: #F8FAFC !important; }
+    html.dark .bg-light-surface-container-lowest { background-color: #0F172A !important; }
+    html.dark .bg-light-surface-container-lowest\/85 { background-color: rgba(15, 23, 42, 0.88) !important; }
+    html.dark .bg-light-surface-container-low { background-color: #1E293B !important; }
+    html.dark .bg-light-surface-container { background-color: #263348 !important; }
+    html.dark .bg-light-secondary-container, html.dark .bg-light-secondary-container\/70, html.dark .bg-warm-ochre-tint { background-color: #1E293B !important; }
+    html.dark .text-light-on-surface, html.dark .text-light-on-background { color: #F8FAFC !important; }
+    html.dark .text-light-on-surface-variant { color: #CBD5E1 !important; }
+    html.dark .text-light-primary, html.dark .text-warm-ochre { color: #818CF8 !important; }
+    html.dark .border-light-outline-variant, html.dark .border-light-outline-variant\/60 { border-color: #334155 !important; }
+    html.dark input, html.dark textarea, html.dark select { background-color: #0F172A !important; color: #F8FAFC !important; border-color: #334155 !important; }
+    html.dark .bg-light-primary { background-color: #4F46E5 !important; color: #FFFFFF !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../batch-home/BatchMemorialHome.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyDN7hkuKc5NrBhPAE81DWRAb3ZQiBV4pMLcG4Cl-7FRPVlFd5XF-0w4NXxHx7DHwEG4PikbeATH_K3Ll2VrzpqtyQfoy3X29MwjJT8jCuqL0MaOzc9Lmy-x7IH4pLvCUo-u2wiyfHl8dbiKaK5RLMsxu5aJmfb8d57Gb-54tRhLPAdiabSCh0y0Adx2CeZ9W_maCIvB-0Dv-gyOGrOYqJmTb94pmFqiFWBNdw4Q7BiQlJ6IcErQDhAACQ" alt="UPSCJ SSC Batch 2025 Logo" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap" data-design-text-token="title-md">UPSCJ SSC Batch 2025</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="../batch-home/BatchMemorialHome.html" data-i18n="nav_home" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">About Us</a>
+          <a href="../batch-directory/BatchDirectory.html" data-i18n="nav_batch" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Batch</a>
+          <a href="../teachers-directory/TeachersDirectory.html" data-i18n="nav_teachers" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Teachers</a>
+          <a href="../memories-wall/MemoriesWall.html" data-i18n="nav_memories" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Memories</a>
+          <a href="../batch-timeline/BatchTimeline.html" data-i18n="nav_timeline" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Timeline</a>
+          <a href="../discussions/Discussions.html" data-i18n="nav_discussions" class="font-label text-label-lg text-light-primary whitespace-nowrap transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Discussions</a>
+          <a href="../documentation/Documentation.html" data-i18n="nav_docs" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Docs</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Toggle dark mode" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span id="theme-thumb" class="absolute left-1 top-1 bottom-1 w-7 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="theme-icon-light" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            </span>
+            <span id="theme-icon-dark" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            </span>
+          </button>
+          <button id="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language between English and Bangla" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="lang-thumb" class="absolute left-1 top-1 bottom-1 w-9 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="lang-label-en" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-md">EN</span>
+            <span id="lang-label-bn" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-md">বাং</span>
+          </button>
+          <div class="relative hidden sm:inline-flex" id="notifications-wrapper">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-haspopup="true" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+              <span id="notifications-dot" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-menu" class="hidden absolute right-0 top-12 w-80 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-md z-50">
+              <div class="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-title text-title-sm text-light-on-surface">Notifications</span>
+                <button id="mark-all-read" type="button" class="font-label text-label-sm text-light-primary hover:underline">Mark all read</button>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="../memories-wall/MemoriesWall.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Ananya Rao shared a new memory: <strong class="font-medium">Final Jury Prep</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">2h ago</span>
+                </a>
+                <a href="../discussions/Discussions.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Meera Krishnan replied to <strong class="font-medium">Reunion 2031 planning</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">5h ago</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="../user-profile/UserProfile.html" aria-label="My Profile" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+      <!-- Page Title -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-warm-ochre uppercase" data-i18n="forum_eyebrow" data-design-text-token="mono-sm">R/UNITEDIANS25 · BATCH FORUM</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-i18n="forum_title" data-design-text-token="headline-lg">Batch Discussions</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-i18n="forum_subtitle" data-design-text-token="body-md">Start a topic, upvote ideas, and join nested threads with verified batchmates.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Main Feed Column -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg min-w-0">
+
+          <!-- Create Topic Composer -->
+          <section aria-label="Create a new topic" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10" alt="Your Avatar" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+                <span class="font-title text-title-md text-light-on-surface" data-i18n="composer_heading" data-design-text-token="title-md">Start a New Topic</span>
+              </div>
+              <button id="toggle-composer-btn" type="button" class="font-label text-label-md text-light-primary hover:underline" data-i18n="composer_collapse" data-design-text-token="label-md">Hide</button>
+            </div>
+
+            <form id="new-topic-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <div class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                  <label for="topic-title" class="font-label text-label-md text-light-on-surface-variant" data-i18n="label_topic_title" data-design-text-token="label-md">Topic Title</label>
+                  <input id="topic-title" type="text" required placeholder="e.g., Where should we host the 2029 batch reunion?" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="topic-flair" class="font-label text-label-md text-light-on-surface-variant" data-i18n="label_flair" data-design-text-token="label-md">Flair</label>
+                  <select id="topic-flair" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+                    <option value="Reunion">Reunion</option>
+                    <option value="Memories">Memories</option>
+                    <option value="Career &amp; Help">Career &amp; Help</option>
+                    <option value="Nostalgia">Nostalgia</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="topic-body" class="font-label text-label-md text-light-on-surface-variant" data-i18n="label_topic_body" data-design-text-token="label-md">Details</label>
+                <textarea id="topic-body" rows="3" required placeholder="Share your thoughts, poll options, or story to kick off the thread..." class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary"></textarea>
+              </div>
+
+              <div class="flex items-center justify-end gap-gutter-md">
+                <button type="submit" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary" data-i18n="btn_post_topic" data-design-text-token="label-lg">
+                  Post Topic
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Sort & Flair Filter Bar -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs" role="group" aria-label="Sort topics">
+              <button type="button" data-sort="hot" class="sort-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_fire_department</span>
+                <span data-i18n="sort_hot">Hot</span>
+              </button>
+              <button type="button" data-sort="new" class="sort-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md whitespace-nowrap hover:text-light-primary" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+                <span data-i18n="sort_new">New</span>
+              </button>
+              <button type="button" data-sort="top" class="sort-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md whitespace-nowrap hover:text-light-primary" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_up</span>
+                <span data-i18n="sort_top">Top</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-gutter-xs flex-wrap" role="group" aria-label="Filter by flair">
+              <button type="button" data-flair="All" class="flair-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-primary font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">All</button>
+              <button type="button" data-flair="Reunion" class="flair-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md whitespace-nowrap hover:text-light-primary" data-design-text-token="label-md">Reunion</button>
+              <button type="button" data-flair="Memories" class="flair-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md whitespace-nowrap hover:text-light-primary" data-design-text-token="label-md">Memories</button>
+              <button type="button" data-flair="Career &amp; Help" class="flair-filter-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md whitespace-nowrap hover:text-light-primary" data-design-text-token="label-md">Career &amp; Help</button>
+            </div>
+          </div>
+
+          <!-- Topics Feed Container -->
+          <div id="topics-feed" class="flex flex-col gap-gutter-lg"></div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+          <!-- Community Card -->
+          <section class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyDN7hkuKc5NrBhPAE81DWRAb3ZQiBV4pMLcG4Cl-7FRPVlFd5XF-0w4NXxHx7DHwEG4PikbeATH_K3Ll2VrzpqtyQfoy3X29MwjJT8jCuqL0MaOzc9Lmy-x7IH4pLvCUo-u2wiyfHl8dbiKaK5RLMsxu5aJmfb8d57Gb-54tRhLPAdiabSCh0y0Adx2CeZ9W_maCIvB-0Dv-gyOGrOYqJmTb94pmFqiFWBNdw4Q7BiQlJ6IcErQDhAACQ" alt="UPSCJ SSC Batch 2025" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <h2 class="font-headline text-title-lg text-light-on-surface" data-i18n="sidebar_community_title" data-design-text-token="title-lg">r/unitedians25</h2>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRIVATE BATCH FORUM</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="sidebar_community_desc" data-design-text-token="body-md">
+              A dedicated space for UPSCJ SSC Batch 2025 classmates and teachers to propose reunion plans, share campus stories, and help each other out.
+            </p>
+            <div class="grid grid-cols-2 gap-gutter-md py-gutter-sm border-y border-light-outline-variant">
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">58</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="stat_members" data-design-text-token="body-sm">Verified Members</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-sm text-warm-ochre" data-design-text-token="headline-sm">12</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="stat_online" data-design-text-token="body-sm">Active Today</span>
+              </div>
+            </div>
+            <button id="sidebar-new-topic-btn" type="button" class="w-full py-gutter-sm px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container" data-i18n="btn_create_post" data-design-text-token="label-lg">
+              Create Topic
+            </button>
+          </section>
+
+          <!-- Guidelines Card -->
+          <section class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-i18n="sidebar_rules_title" data-design-text-token="title-lg">Forum Guidelines</h2>
+            <ol class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant list-decimal pl-gutter-md">
+              <li data-i18n="rule_1">Verified UPSCJ SSC Batch 2025 batchmates and faculty only.</li>
+              <li data-i18n="rule_2">Keep debates friendly—upvote helpful answers and memories.</li>
+              <li data-i18n="rule_3">Tag posts with the right flair so everyone can find them.</li>
+            </ol>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">UPSCJ SSC Batch 2025 · Keepsake Archive</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Private memorial &amp; discussion archive for batch members and faculty.</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NEXT REUNION · MAY 2029</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png|||fb241bd9bfe1a4b3===../../images/an_image.png">
+    (function () {
+      const INITIAL_TOPICS = [
+        {
+          id: 't1',
+          title: 'Where should we host our 5-Year Batch Reunion in May 2029?',
+          body: 'We have 65 classmates across 4 cities now. Should we book the old campus auditorium for an evening dinner, or plan a weekend retreat at Sylhet / Munnar hills like our Year 3 trip?',
+          flair: 'Reunion',
+          author: 'Rohan Deshmukh',
+          avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+          timeAgo: '2 hours ago',
+          createdAt: 3,
+          votes: 42,
+          userVote: 1,
+          expanded: true,
+          comments: [
+            {
+              id: 'c1',
+              author: 'Ananya Nair',
+              avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+              timeAgo: '1 hour ago',
+              text: 'Campus auditorium for Day 1 so Prof. Kulkarni and all our teachers can easily join, followed by a weekend trip for whoever can stay!',
+              votes: 18,
+              userVote: 0,
+              replies: [
+                {
+                  id: 'r1',
+                  author: 'Rohan Deshmukh',
+                  avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+                  timeAgo: '45 mins ago',
+                  text: 'Love that hybrid idea—daytime campus tour + dinner with teachers, then bus trip!',
+                  votes: 9,
+                  userVote: 0
+                }
+              ]
+            },
+            {
+              id: 'c2',
+              author: 'Prof. Arvind Kulkarni',
+              avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+              timeAgo: '30 mins ago',
+              text: 'Count me in for the campus evening! Let me know the dates early so I can reserve the courtyard.',
+              votes: 24,
+              userVote: 1,
+              replies: []
+            }
+          ]
+        },
+        {
+          id: 't2',
+          title: 'Anyone still have the raw Drive folder from the Farewell Night acoustic set?',
+          body: 'I am putting together a highlight reel for the Memories page and missing the last 10 minutes of the rooftop jam session. Drop a link or ping me if you backed it up!',
+          flair: 'Memories',
+          author: 'Ananya Nair',
+          avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+          timeAgo: '6 hours ago',
+          createdAt: 2,
+          votes: 29,
+          userVote: 0,
+          expanded: false,
+          comments: [
+            {
+              id: 'c3',
+              author: 'Meera Iyer',
+              avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+              timeAgo: '4 hours ago',
+              text: 'I have the uncompressed audio + 4 clips on my Google Drive. Will upload them to Share Moment tonight.',
+              votes: 11,
+              userVote: 0,
+              replies: []
+            }
+          ]
+        },
+        {
+          id: 't3',
+          title: 'Referrals & mentorship thread for Batch 25 folks switching roles this quarter',
+          body: 'Drop what roles or cities you are targeting, or reply if your team is hiring. Let us keep helping each other out.',
+          flair: 'Career & Help',
+          author: 'Kabir Sen',
+          avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+          timeAgo: '1 day ago',
+          createdAt: 1,
+          votes: 35,
+          userVote: 0,
+          expanded: false,
+          comments: []
+        }
+      ];
+
+      let topics = JSON.parse(JSON.stringify(INITIAL_TOPICS));
+      let currentSort = 'hot';
+      let currentFlair = 'All';
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function countComments(topic) {
+        return topic.comments.reduce(function (sum, c) {
+          return sum + 1 + (c.replies ? c.replies.length : 0);
+        }, 0);
+      }
+
+      function renderFeed() {
+        const container = document.getElementById('topics-feed');
+        if (!container) return;
+
+        let list = topics.filter(function (t) {
+          return currentFlair === 'All' || t.flair === currentFlair;
+        });
+
+        list.sort(function (a, b) {
+          if (currentSort === 'new') return b.createdAt - a.createdAt;
+          if (currentSort === 'top') return b.votes - a.votes;
+          return (b.votes + countComments(b) * 2) - (a.votes + countComments(a) * 2);
+        });
+
+        container.innerHTML = list.map(function (t) {
+          const upClass = t.userVote === 1 ? 'text-light-primary bg-light-secondary-container' : 'text-light-on-surface-variant hover:bg-light-surface-container';
+          const downClass = t.userVote === -1 ? 'text-light-error bg-light-error-container' : 'text-light-on-surface-variant hover:bg-light-surface-container';
+          const totalComments = countComments(t);
+
+          const commentsHtml = t.expanded ? (
+            '<div class="mt-gutter-md pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">' +
+              '<form data-comment-form="' + t.id + '" class="flex flex-col sm:flex-row gap-gutter-sm">' +
+                '<input type="text" required placeholder="Add a comment to this thread..." class="flex-1 px-gutter-md py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">' +
+                '<button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md whitespace-nowrap hover:bg-light-primary-container" data-design-text-token="label-md">Comment</button>' +
+              '</form>' +
+              (t.comments.length === 0
+                ? '<p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">No comments yet. Start the discussion above.</p>'
+                : t.comments.map(function (c) {
+                    const repliesHtml = (c.replies || []).map(function (r) {
+                      return '<div class="ml-gutter-lg pl-gutter-md border-l-2 border-light-outline-variant flex flex-col gap-gutter-xs">' +
+                        '<div class="flex items-center gap-gutter-xs">' +
+                          '<img src="' + r.avatar + '" alt="' + escapeHtml(r.author) + '" class="w-5 h-5 rounded-full object-cover">' +
+                          '<span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">' + escapeHtml(r.author) + '</span>' +
+                          '<span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· ' + escapeHtml(r.timeAgo) + '</span>' +
+                        '</div>' +
+                        '<p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">' + escapeHtml(r.text) + '</p>' +
+                      '</div>';
+                    }).join('');
+
+                    return '<div class="pl-gutter-md border-l-2 border-light-outline-variant flex flex-col gap-gutter-sm">' +
+                      '<div class="flex items-center gap-gutter-xs">' +
+                        '<img src="' + c.avatar + '" alt="' + escapeHtml(c.author) + '" class="w-6 h-6 rounded-full object-cover">' +
+                        '<span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">' + escapeHtml(c.author) + '</span>' +
+                        '<span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· ' + escapeHtml(c.timeAgo) + '</span>' +
+                      '</div>' +
+                      '<p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">' + escapeHtml(c.text) + '</p>' +
+                      '<div class="flex items-center gap-gutter-md">' +
+                        '<button type="button" data-cvote="' + t.id + ':' + c.id + '" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">' +
+                          '<span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>' +
+                          '<span>' + c.votes + '</span>' +
+                        '</button>' +
+                        '<button type="button" data-reply-toggle="' + t.id + ':' + c.id + '" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">' +
+                          '<span class="material-symbols-outlined text-title-md" aria-hidden="true">reply</span>' +
+                          '<span>Reply</span>' +
+                        '</button>' +
+                      '</div>' +
+                      '<form data-reply-form="' + t.id + ':' + c.id + '" class="hidden flex gap-gutter-sm">' +
+                        '<input type="text" required placeholder="Write a reply..." class="flex-1 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface">' +
+                        '<button type="submit" class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">Reply</button>' +
+                      '</form>' +
+                      repliesHtml +
+                    '</div>';
+                  }).join('')) +
+            '</div>'
+          ) : '';
+
+          return '<article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex gap-gutter-md">' +
+            '<div class="flex flex-col items-center gap-gutter-xs shrink-0 pt-gutter-xs">' +
+              '<button type="button" aria-label="Upvote topic" data-vote="' + t.id + ':1" class="w-8 h-8 rounded flex items-center justify-center transition-colors duration-state-change ' + upClass + '">' +
+                '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>' +
+              '</button>' +
+              '<span class="font-mono text-mono-sm text-light-on-surface font-bold" data-design-text-token="mono-sm">' + t.votes + '</span>' +
+              '<button type="button" aria-label="Downvote topic" data-vote="' + t.id + ':-1" class="w-8 h-8 rounded flex items-center justify-center transition-colors duration-state-change ' + downClass + '">' +
+                '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>' +
+              '</button>' +
+            '</div>' +
+            '<div class="flex-1 min-w-0 flex flex-col gap-gutter-sm">' +
+              '<div class="flex items-center gap-gutter-sm flex-wrap">' +
+                '<span class="px-gutter-sm py-gutter-xs rounded-full bg-warm-ochre-tint text-warm-ochre font-label text-label-md" data-design-text-token="label-md">' + escapeHtml(t.flair) + '</span>' +
+                '<img src="' + t.avatar + '" alt="' + escapeHtml(t.author) + '" class="w-5 h-5 rounded-full object-cover">' +
+                '<span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">' + escapeHtml(t.author) + ' · ' + escapeHtml(t.timeAgo) + '</span>' +
+              '</div>' +
+              '<h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">' + escapeHtml(t.title) + '</h3>' +
+              '<p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">' + escapeHtml(t.body) + '</p>' +
+              '<div class="flex items-center gap-gutter-md pt-gutter-xs">' +
+                '<button type="button" data-toggle-thread="' + t.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-container" data-design-text-token="label-md">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble_outline</span>' +
+                  '<span>' + totalComments + ' Comments</span>' +
+                '</button>' +
+                '<button type="button" data-share-topic="' + t.id + '" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low" data-design-text-token="label-md">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>' +
+                  '<span>Share</span>' +
+                '</button>' +
+              '</div>' +
+              commentsHtml +
+            '</div>' +
+          '</article>';
+        }).join('');
+      }
+
+      document.addEventListener('click', function (e) {
+        const voteBtn = e.target.closest('[data-vote]');
+        if (voteBtn) {
+          const parts = voteBtn.getAttribute('data-vote').split(':');
+          const id = parts[0], dir = parseInt(parts[1], 10);
+          const t = topics.find(function (x) { return x.id === id; });
+          if (t) {
+            if (t.userVote === dir) { t.votes -= dir; t.userVote = 0; }
+            else { t.votes += dir - t.userVote; t.userVote = dir; }
+            renderFeed();
+          }
+          return;
+        }
+
+        const toggleBtn = e.target.closest('[data-toggle-thread]');
+        if (toggleBtn) {
+          const id = toggleBtn.getAttribute('data-toggle-thread');
+          const t = topics.find(function (x) { return x.id === id; });
+          if (t) { t.expanded = !t.expanded; renderFeed(); }
+          return;
+        }
+
+        const cvoteBtn = e.target.closest('[data-cvote]');
+        if (cvoteBtn) {
+          const parts = cvoteBtn.getAttribute('data-cvote').split(':');
+          const t = topics.find(function (x) { return x.id === parts[0]; });
+          if (t) {
+            const c = t.comments.find(function (y) { return y.id === parts[1]; });
+            if (c) {
+              c.userVote = c.userVote === 1 ? 0 : 1;
+              c.votes += c.userVote === 1 ? 1 : -1;
+              renderFeed();
+            }
+          }
+          return;
+        }
+
+        const replyToggle = e.target.closest('[data-reply-toggle]');
+        if (replyToggle) {
+          const key = replyToggle.getAttribute('data-reply-toggle');
+          const form = document.querySelector('[data-reply-form="' + key + '"]');
+          if (form) form.classList.toggle('hidden');
+          return;
+        }
+
+        const shareBtn = e.target.closest('[data-share-topic]');
+        if (shareBtn) {
+          const span = shareBtn.querySelector('span:last-child');
+          if (span) { span.textContent = 'Link copied!'; setTimeout(function () { span.textContent = 'Share'; }, 1500); }
+        }
+      });
+
+      document.addEventListener('submit', function (e) {
+        const cForm = e.target.closest('[data-comment-form]');
+        if (cForm) {
+          e.preventDefault();
+          const id = cForm.getAttribute('data-comment-form');
+          const input = cForm.querySelector('input');
+          const t = topics.find(function (x) { return x.id === id; });
+          if (t && input && input.value.trim()) {
+            t.comments.push({
+              id: 'c' + Date.now(),
+              author: 'Rohan Deshmukh',
+              avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+              timeAgo: 'Just now',
+              text: input.value.trim(),
+              votes: 1,
+              userVote: 1,
+              replies: []
+            });
+            renderFeed();
+          }
+          return;
+        }
+
+        const rForm = e.target.closest('[data-reply-form]');
+        if (rForm) {
+          e.preventDefault();
+          const parts = rForm.getAttribute('data-reply-form').split(':');
+          const input = rForm.querySelector('input');
+          const t = topics.find(function (x) { return x.id === parts[0]; });
+          if (t && input && input.value.trim()) {
+            const c = t.comments.find(function (y) { return y.id === parts[1]; });
+            if (c) {
+              c.replies = c.replies || [];
+              c.replies.push({
+                id: 'r' + Date.now(),
+                author: 'Rohan Deshmukh',
+                avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+                timeAgo: 'Just now',
+                text: input.value.trim(),
+                votes: 1,
+                userVote: 1
+              });
+              renderFeed();
+            }
+          }
+        }
+      });
+
+      const newTopicForm = document.getElementById('new-topic-form');
+      if (newTopicForm) {
+        newTopicForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const titleEl = document.getElementById('topic-title');
+          const flairEl = document.getElementById('topic-flair');
+          const bodyEl = document.getElementById('topic-body');
+          if (!titleEl.value.trim() || !bodyEl.value.trim()) return;
+          topics.unshift({
+            id: 't' + Date.now(),
+            title: titleEl.value.trim(),
+            body: bodyEl.value.trim(),
+            flair: flairEl.value,
+            author: 'Rohan Deshmukh',
+            avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrBOUFt6Lh6YQpXeHrYEmTAh6DUPsU1bhBi1HIju2PStJAnE32DwXhlo8DiE29ApyEuVUN9MXEHY8jVledJJ0DvyrpyV88FnQ_3uJtBByibUbkgN8-ap5mLibht-u2_c1UIuHsEzuUUH0JeR_hzdMS_6mEDUsT5zrlcuwIHAQxj4YN-Y3r6D4pHvJOmyGag0d6ARbVl1Y67m40GaiCba8OdY5Keojb92F1h8dkPofQMzun10',
+            timeAgo: 'Just now',
+            createdAt: Date.now(),
+            votes: 1,
+            userVote: 1,
+            expanded: true,
+            comments: []
+          });
+          titleEl.value = '';
+          bodyEl.value = '';
+          renderFeed();
+        });
+      }
+
+      const toggleComposerBtn = document.getElementById('toggle-composer-btn');
+      if (toggleComposerBtn && newTopicForm) {
+        toggleComposerBtn.addEventListener('click', function () {
+          const hidden = newTopicForm.classList.toggle('hidden');
+          toggleComposerBtn.textContent = hidden ? 'Show' : 'Hide';
+        });
+      }
+
+      const sidebarNewBtn = document.getElementById('sidebar-new-topic-btn');
+      if (sidebarNewBtn && newTopicForm) {
+        sidebarNewBtn.addEventListener('click', function () {
+          newTopicForm.classList.remove('hidden');
+          const titleEl = document.getElementById('topic-title');
+          if (titleEl) titleEl.focus();
+        });
+      }
+
+      document.querySelectorAll('.sort-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentSort = btn.getAttribute('data-sort');
+          document.querySelectorAll('.sort-btn').forEach(function (b) {
+            const active = b === btn;
+            b.className = 'sort-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full font-label text-label-md whitespace-nowrap ' + (active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:text-light-primary');
+          });
+          renderFeed();
+        });
+      });
+
+      document.querySelectorAll('.flair-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentFlair = btn.getAttribute('data-flair');
+          document.querySelectorAll('.flair-filter-btn').forEach(function (b) {
+            const active = b === btn;
+            b.className = 'flair-filter-btn px-gutter-sm py-gutter-xs rounded font-label text-label-md whitespace-nowrap ' + (active ? 'bg-light-secondary-container text-light-primary' : 'bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:text-light-primary');
+          });
+          renderFeed();
+        });
+      });
+
+      renderFeed();
+
+      // Bilingual EN / বাংলা Switcher
+      const I18N = {
+        en: {
+          nav_home: 'Home', nav_about: 'About Us', nav_batch: 'Batch', nav_memories: 'Memories', nav_discussions: 'Discussions', nav_teachers: 'Teachers', nav_docs: 'Docs', nav_admin: 'Admin', nav_add_memory: 'Add Memory',
+          forum_eyebrow: 'R/UNITEDIANS25 · BATCH FORUM', forum_title: 'Batch Discussions', forum_subtitle: 'Start a topic, upvote ideas, and join nested threads with verified batchmates.',
+          composer_heading: 'Start a New Topic', composer_collapse: 'Hide', label_topic_title: 'Topic Title', label_flair: 'Flair', label_topic_body: 'Details', btn_post_topic: 'Post Topic',
+          sort_hot: 'Hot', sort_new: 'New', sort_top: 'Top',
+          sidebar_community_title: 'r/unitedians25', sidebar_community_desc: 'A dedicated space for UPSCJ SSC Batch 2025 classmates and teachers to propose reunion plans, share campus stories, and help each other out.',
+          stat_members: 'Verified Members', stat_online: 'Active Today', btn_create_post: 'Create Topic',
+          sidebar_rules_title: 'Forum Guidelines', rule_1: 'Verified UPSCJ SSC Batch 2025 batchmates and faculty only.', rule_2: 'Keep debates friendly—upvote helpful answers and memories.', rule_3: 'Tag posts with the right flair so everyone can find them.'
+        },
+        bn: {
+          nav_home: 'হোম', nav_about: 'আমাদের কথা', nav_batch: 'ব্যাচ', nav_memories: 'স্মৃতি', nav_discussions: 'আলোচনা', nav_teachers: 'শিক্ষকবৃন্দ', nav_docs: 'নির্দেশিকা', nav_admin: 'অ্যাডমিন', nav_add_memory: 'স্মৃতি যোগ করুন',
+          forum_eyebrow: 'আর/ইউনাইটেডিয়ান্স২৫ · ব্যাচ ফোরাম', forum_title: 'ব্যাচ আলোচনা ফোরাম', forum_subtitle: 'নতুন বিষয় শুরু করুন, পছন্দের মতামতে আপভোট দিন এবং সহপাঠীদের সাথে আলোচনা করুন।',
+          composer_heading: 'নতুন টপিক লিখুন', composer_collapse: 'লুকান', label_topic_title: 'টপিকের শিরোনাম', label_flair: 'বিভাগ', label_topic_body: 'বিস্তারিত', btn_post_topic: 'পোস্ট করুন',
+          sort_hot: 'জনপ্রিয়', sort_new: 'নতুন', sort_top: 'শীর্ষ',
+          sidebar_community_title: 'আর/ইউনাইটেডিয়ান্স২৫', sidebar_community_desc: 'ইউনাইটেডিয়ান্স ২৫-এর সহপাঠী ও শিক্ষকদের পুনর্মিলনী পরিকল্পনা, ক্যাম্পাস গল্প ও সহযোগিতার জন্য নির্ধারিত ফোরাম।',
+          stat_members: 'যাচাইকৃত সদস্য', stat_online: 'আজ সক্রিয়', btn_create_post: 'নতুন টপিক',
+          sidebar_rules_title: 'ফোরাম নীতিমালা', rule_1: 'শুধুমাত্র যাচাইকৃত ইউনাইটেডিয়ান্স ২৫ সহপাঠী ও শিক্ষকদের জন্য।', rule_2: 'সৌহার্দ্যপূর্ণ আলোচনা বজায় রাখুন এবং উপকারী উত্তরে আপভোট দিন।', rule_3: 'সহজে খুঁজে পেতে সঠিক বিভাগ নির্বাচন করুন।'
+        }
+      };
+
+      function applyLanguage(lang) {
+        const isBn = lang === 'bn';
+        document.documentElement.lang = isBn ? 'bn' : 'en';
+        try { localStorage.setItem('unitedians_lang', lang); } catch (e) {}
+        const toggle = document.getElementById('lang-toggle'), thumb = document.getElementById('lang-thumb'), lblEn = document.getElementById('lang-label-en'), lblBn = document.getElementById('lang-label-bn');
+        if (toggle && thumb && lblEn && lblBn) {
+          toggle.setAttribute('aria-checked', isBn ? 'true' : 'false');
+          thumb.style.transform = isBn ? 'translateX(36px)' : 'translateX(0px)';
+          lblEn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-surface-variant' : 'text-light-on-primary');
+          lblBn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-primary' : 'text-light-on-surface-variant');
+        }
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const k = el.getAttribute('data-i18n');
+          if (I18N[lang][k]) el.textContent = I18N[lang][k];
+        });
+      }
+
+      let currentLang = 'en';
+      try { const s = localStorage.getItem('unitedians_lang'); if (s === 'bn' || s === 'en') currentLang = s; } catch (e) {}
+      applyLanguage(currentLang);
+      const tBtn = document.getElementById('lang-toggle');
+      if (tBtn) tBtn.addEventListener('click', function () { currentLang = currentLang === 'en' ? 'bn' : 'en'; applyLanguage(currentLang); });
+    })();
+  </script>
+  <script>
+    (function () {
+      const btn = document.getElementById('notifications-btn');
+      const menu = document.getElementById('notifications-menu');
+      const dot = document.getElementById('notifications-dot');
+      const markRead = document.getElementById('mark-all-read');
+      if (btn && menu) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', isOpen);
+          btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        });
+        document.addEventListener('click', function (e) {
+          if (!menu.classList.contains('hidden') && !menu.contains(e.target) && e.target !== btn) {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      if (markRead && dot) {
+        markRead.addEventListener('click', function () {
+          dot.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+  <script id="theme-toggle-script">
+    (function () {
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        document.documentElement.classList.toggle("dark", isDark);
+        try { localStorage.setItem("unitedians_theme", isDark ? "dark" : "light"); } catch (e) {}
+        const toggle = document.getElementById("theme-toggle");
+        const thumb = document.getElementById("theme-thumb");
+        const iconLight = document.getElementById("theme-icon-light");
+        const iconDark = document.getElementById("theme-icon-dark");
+        if (toggle && thumb && iconLight && iconDark) {
+          toggle.setAttribute("aria-checked", isDark ? "true" : "false");
+          thumb.style.transform = isDark ? "translateX(28px)" : "translateX(0px)";
+          iconLight.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-surface-variant" : "text-light-on-primary");
+          iconDark.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-primary" : "text-light-on-surface-variant");
+        }
+      }
+      let currentTheme = "light";
+      try { const saved = localStorage.getItem("unitedians_theme"); if (saved === "dark" || saved === "light") currentTheme = saved; } catch (e) {}
+      applyTheme(currentTheme);
+      const btn = document.getElementById("theme-toggle");
+      if (btn) btn.addEventListener("click", function () {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        applyTheme(currentTheme);
+      });
+    })();
+  </script>
+
+
+</body></html>

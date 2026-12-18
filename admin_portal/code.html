@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — UPSCJ SSC Batch 2025</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ochre-tint': '#EEF2FF',
+        'warm-ochre': '#4338CA',
+        'light-primary': '#4F46E5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#EEF2FF',
+        'light-secondary': '#0F172A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EEF2FF',
+        'light-on-secondary-container': '#3730A3',
+        'light-tertiary': '#2563EB',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBEAFE',
+        'light-on-tertiary-container': '#1E40AF',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0B1120',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#818CF8',
+        'dark-primary': '#818CF8',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#312E81',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A8A',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#070B14',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4F46E5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+Bengali:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html[lang="bn"] body, html[lang="bn"] .font-body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; }
+  </style>
+  <style id="dark-mode-styles">
+    html.dark body, html.dark .bg-light-surface, html.dark .bg-light-background { background-color: #0B1120 !important; color: #F8FAFC !important; }
+    html.dark .bg-light-surface-container-lowest { background-color: #0F172A !important; }
+    html.dark .bg-light-surface-container-lowest\/85 { background-color: rgba(15, 23, 42, 0.88) !important; }
+    html.dark .bg-light-surface-container-low { background-color: #1E293B !important; }
+    html.dark .bg-light-surface-container { background-color: #263348 !important; }
+    html.dark .bg-light-secondary-container, html.dark .bg-light-secondary-container\/70, html.dark .bg-warm-ochre-tint { background-color: #1E293B !important; }
+    html.dark .text-light-on-surface, html.dark .text-light-on-background { color: #F8FAFC !important; }
+    html.dark .text-light-on-surface-variant { color: #CBD5E1 !important; }
+    html.dark .text-light-primary, html.dark .text-warm-ochre { color: #818CF8 !important; }
+    html.dark .border-light-outline-variant, html.dark .border-light-outline-variant\/60 { border-color: #334155 !important; }
+    html.dark input, html.dark textarea, html.dark select { background-color: #0F172A !important; color: #F8FAFC !important; border-color: #334155 !important; }
+    html.dark .bg-light-primary { background-color: #4F46E5 !important; color: #FFFFFF !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/85 backdrop-blur-md border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../batch-home/BatchMemorialHome.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyDN7hkuKc5NrBhPAE81DWRAb3ZQiBV4pMLcG4Cl-7FRPVlFd5XF-0w4NXxHx7DHwEG4PikbeATH_K3Ll2VrzpqtyQfoy3X29MwjJT8jCuqL0MaOzc9Lmy-x7IH4pLvCUo-u2wiyfHl8dbiKaK5RLMsxu5aJmfb8d57Gb-54tRhLPAdiabSCh0y0Adx2CeZ9W_maCIvB-0Dv-gyOGrOYqJmTb94pmFqiFWBNdw4Q7BiQlJ6IcErQDhAACQ" alt="UPSCJ SSC Batch 2025 Logo" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shadow-sm shrink-0">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap" data-design-text-token="title-md">Batch Memories</span>
+            <span class="font-mono text-mono-sm text-light-primary whitespace-nowrap" data-design-text-token="mono-sm">UPSCJ · SSC BATCH 2025</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="../batch-home/BatchMemorialHome.html" data-i18n="nav_home" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">About Us</a>
+          <a href="../batch-directory/BatchDirectory.html" data-i18n="nav_batch" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Batch</a>
+          <a href="../teachers-directory/TeachersDirectory.html" data-i18n="nav_teachers" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Teachers</a>
+          <a href="../memories-wall/MemoriesWall.html" data-i18n="nav_memories" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Memories</a>
+          <a href="../batch-timeline/BatchTimeline.html" data-i18n="nav_timeline" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Timeline</a>
+          <a href="../discussions/Discussions.html" data-i18n="nav_discussions" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Discussions</a>
+          <a href="../documentation/Documentation.html" data-i18n="nav_docs" class="font-label text-label-lg text-light-on-surface-variant whitespace-nowrap transition-colors duration-state-change ease-state-change hover:text-light-primary" data-design-text-token="label-lg">Docs</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode" title="Toggle dark mode" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span id="theme-thumb" class="absolute left-1 top-1 bottom-1 w-7 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="theme-icon-light" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">light_mode</span>
+            </span>
+            <span id="theme-icon-dark" class="relative z-10 w-7 inline-flex items-center justify-center text-light-on-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">dark_mode</span>
+            </span>
+          </button>
+          <button id="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language between English and Bangla" class="relative inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="lang-thumb" class="absolute left-1 top-1 bottom-1 w-9 rounded-full bg-light-primary transition-transform duration-state-change ease-state-change"></span>
+            <span id="lang-label-en" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-md">EN</span>
+            <span id="lang-label-bn" class="relative z-10 w-9 text-center font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-md">বাং</span>
+          </button>
+          <div class="relative hidden sm:inline-flex" id="notifications-wrapper">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-haspopup="true" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+              <span id="notifications-dot" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-menu" class="hidden absolute right-0 top-12 w-80 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-md z-50">
+              <div class="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-title text-title-sm text-light-on-surface">Notifications</span>
+                <button id="mark-all-read" type="button" class="font-label text-label-sm text-light-primary hover:underline">Mark all read</button>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="../memories-wall/MemoriesWall.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Ananya Rao shared a new memory: <strong class="font-medium">Final Jury Prep</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">2h ago</span>
+                </a>
+                <a href="../discussions/Discussions.html" class="flex flex-col gap-gutter-xs p-gutter-xs rounded hover:bg-light-surface-container-low transition-colors">
+                  <span class="font-body text-body-sm text-light-on-surface">Meera Krishnan replied to <strong class="font-medium">Reunion 2031 planning</strong></span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">5h ago</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <a href="../user-profile/UserProfile.html" aria-label="My Space" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Quick Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant/60 px-gutter-md py-gutter-xs flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../batch-home/BatchMemorialHome.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Home</a>
+        <a href="../memories-wall/MemoriesWall.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Memories</a>
+        <a href="../batch-timeline/BatchTimeline.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Timeline</a>
+        <a href="../batch-directory/BatchDirectory.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Batch</a>
+        <a href="../teachers-directory/TeachersDirectory.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Teachers</a>
+        <a href="../discussions/Discussions.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">Discussions</a>
+        <a href="../user-profile/UserProfile.html" class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap py-gutter-xs">My Space</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Admin Sidebar Navigation -->
+        <aside class="lg:col-span-3 flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-inverse-surface text-light-inverse-on-surface shadow-md">
+          <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">ADMIN CONSOLE</span>
+            <span class="font-headline text-title-lg text-light-inverse-on-surface" data-design-text-token="title-lg">UPSCJ SSC Batch 2025</span>
+          </div>
+
+          <nav aria-label="Admin sections" class="flex flex-col gap-gutter-xs">
+            <a href="#overview" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+              <span>Overview</span>
+            </a>
+            <a href="#pending-queue" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg hover:bg-dark-surface-container-low hover:text-light-inverse-on-surface">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">how_to_reg</span>
+                <span>Approvals</span>
+              </span>
+              <span class="px-gutter-xs rounded-full bg-light-primary/30 text-light-inverse-primary font-mono text-mono-sm">3</span>
+            </a>
+            <a href="../batch-directory/BatchDirectory.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg hover:bg-dark-surface-container-low hover:text-light-inverse-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+              <span>Members</span>
+            </a>
+            <a href="../memories-wall/MemoriesWall.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant font-label text-label-lg hover:bg-dark-surface-container-low hover:text-light-inverse-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+              <span>Gallery &amp; Quotes</span>
+            </a>
+          </nav>
+        </aside>
+
+        <!-- Main Dashboard Workspace -->
+        <div id="overview" class="lg:col-span-9 flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">BATCH ADMIN CONSOLE</span>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface" data-design-text-token="display-lg">Admin Portal</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Verify sign-in requests for UPSCJ SSC Batch 2025 members, manage student and teacher lists, and moderate shared quote cards.
+              </p>
+            </div>
+
+            <button type="button" class="self-start md:self-auto inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg">Add Member</span>
+            </button>
+          </div>
+
+          <!-- Summary Metrics -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg">
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">PENDING VERIFICATION</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">3 Requests</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Awaiting your approval</span>
+            </div>
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">ACTIVE ACCOUNTS</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">90</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">65 students &amp; 25 teachers verified</span>
+            </div>
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">QUOTE CARDS</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">148 Published</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Auto-generated from comments</span>
+            </div>
+          </div>
+
+          <!-- Pending Sign-In Verification Queue -->
+          <section id="pending-queue" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden">
+            <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pending Sign-In Requests</h2>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-primary font-mono text-mono-sm whitespace-nowrap" data-design-text-token="mono-sm">3 WAITING</span>
+            </div>
+
+            <div class="divide-y divide-light-outline-variant">
+              <div class="request-row p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Vikramaditya Joshi</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Roll No. 26-39 · vikram.joshi@email.com · Requested 2h ago</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" class="approve-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Approve</span>
+                  </button>
+                  <button type="button" class="decline-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error font-label text-label-lg hover:bg-light-error-container">
+                    <span data-design-text-token="label-lg">Decline</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="request-row p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Neha Kulkarni</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Roll No. 26-44 · neha.k@email.com · Requested 5h ago</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" class="approve-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Approve</span>
+                  </button>
+                  <button type="button" class="decline-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error font-label text-label-lg hover:bg-light-error-container">
+                    <span data-design-text-token="label-lg">Decline</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="request-row p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Prof. Ramesh Iyer</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Faculty · ramesh.iyer@college.edu · Requested 1d ago</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" class="approve-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Approve</span>
+                  </button>
+                  <button type="button" class="decline-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error font-label text-label-lg hover:bg-light-error-container">
+                    <span data-design-text-token="label-lg">Decline</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Dark Navy Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-light-inverse-on-surface" data-design-text-token="title-md">Batch Memories — UPSCJ SSC Batch 2025</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Private memorial archive for batch members and faculty.</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-inverse-primary" data-design-text-token="mono-sm">SESSION 2023–24 · UPSCJ</span>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      const I18N = {
+        en: { nav_home: 'Home', nav_about: 'About Us', nav_batch: 'Batch', nav_memories: 'Memories', nav_timeline: 'Timeline', nav_discussions: 'Discussions', nav_teachers: 'Teachers', nav_docs: 'Docs', nav_admin: 'Admin', nav_add_memory: 'Add Memory' },
+        bn: { nav_home: 'হোম', nav_about: 'আমাদের কথা', nav_batch: 'ব্যাচ', nav_memories: 'স্মৃতি', nav_timeline: 'টাইমলাইন', nav_discussions: 'আলোচনা', nav_teachers: 'শিক্ষকবৃন্দ', nav_docs: 'নির্দেশিকা', nav_admin: 'অ্যাডমিন', nav_add_memory: 'স্মৃতি যোগ করুন' }
+      };
+      const PAGE_TEXT = [
+        ['h1[data-design-text-token="display-lg"]', 'Admin Portal', 'অ্যাডমিন পোর্টাল'],
+        ['main p[data-design-text-token="body-md"]', 'Verify sign-in requests for UPSCJ SSC Batch 2025 members, manage student and teacher lists, and moderate shared quote cards.', 'ব্যাচের সদস্যদের সাইন-ইন অনুরোধ যাচাই করুন এবং শিক্ষার্থী ও শিক্ষকদের তালিকা পরিচালনা করুন।'],
+        ['#pending-queue h2', 'Pending Sign-In Requests', 'অপেক্ষমাণ সাইন-ইন অনুরোধ']
+      ];
+      function applyLanguage(lang) {
+        const isBn = lang === 'bn';
+        document.documentElement.lang = isBn ? 'bn' : 'en';
+        try { localStorage.setItem('unitedians_lang', lang); } catch (e) {}
+        const toggle = document.getElementById('lang-toggle'), thumb = document.getElementById('lang-thumb'), lblEn = document.getElementById('lang-label-en'), lblBn = document.getElementById('lang-label-bn');
+        if (toggle && thumb && lblEn && lblBn) {
+          toggle.setAttribute('aria-checked', isBn ? 'true' : 'false');
+          thumb.style.transform = isBn ? 'translateX(36px)' : 'translateX(0px)';
+          lblEn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-surface-variant' : 'text-light-on-primary');
+          lblBn.className = 'relative z-10 w-9 text-center font-label text-label-md transition-colors duration-state-change ' + (isBn ? 'text-light-on-primary' : 'text-light-on-surface-variant');
+        }
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (I18N[lang][k]) el.textContent = I18N[lang][k]; });
+        PAGE_TEXT.forEach(function (entry) { const el = document.querySelector(entry[0]); if (el) el.textContent = isBn ? entry[2] : entry[1]; });
+      }
+      let currentLang = 'en';
+      try { const s = localStorage.getItem('unitedians_lang'); if (s === 'bn' || s === 'en') currentLang = s; } catch (e) {}
+      applyLanguage(currentLang);
+      const t = document.getElementById('lang-toggle');
+      if (t) t.addEventListener('click', function () { currentLang = currentLang === 'en' ? 'bn' : 'en'; applyLanguage(currentLang); });
+
+      document.querySelectorAll('.approve-btn, .decline-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const row = btn.closest('.request-row');
+          if (row) row.classList.add('hidden');
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      const btn = document.getElementById('notifications-btn');
+      const menu = document.getElementById('notifications-menu');
+      const dot = document.getElementById('notifications-dot');
+      const markRead = document.getElementById('mark-all-read');
+      if (btn && menu) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', isOpen);
+          btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        });
+        document.addEventListener('click', function (e) {
+          if (!menu.classList.contains('hidden') && !menu.contains(e.target) && e.target !== btn) {
+            menu.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      if (markRead && dot) {
+        markRead.addEventListener('click', function () {
+          dot.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+  <script id="theme-toggle-script">
+    (function () {
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        document.documentElement.classList.toggle("dark", isDark);
+        try { localStorage.setItem("unitedians_theme", isDark ? "dark" : "light"); } catch (e) {}
+        const toggle = document.getElementById("theme-toggle");
+        const thumb = document.getElementById("theme-thumb");
+        const iconLight = document.getElementById("theme-icon-light");
+        const iconDark = document.getElementById("theme-icon-dark");
+        if (toggle && thumb && iconLight && iconDark) {
+          toggle.setAttribute("aria-checked", isDark ? "true" : "false");
+          thumb.style.transform = isDark ? "translateX(28px)" : "translateX(0px)";
+          iconLight.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-surface-variant" : "text-light-on-primary");
+          iconDark.className = "relative z-10 w-7 inline-flex items-center justify-center transition-colors duration-state-change " + (isDark ? "text-light-on-primary" : "text-light-on-surface-variant");
+        }
+      }
+      let currentTheme = "light";
+      try { const saved = localStorage.getItem("unitedians_theme"); if (saved === "dark" || saved === "light") currentTheme = saved; } catch (e) {}
+      applyTheme(currentTheme);
+      const btn = document.getElementById("theme-toggle");
+      if (btn) btn.addEventListener("click", function () {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        applyTheme(currentTheme);
+      });
+    })();
+  </script>
+
+
+</body></html>
